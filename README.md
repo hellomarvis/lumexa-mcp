@@ -12,7 +12,7 @@
 In Claude Code:
 
 ```
-/plugin marketplace add LumexaAI/lumexa-claude-plugin
+/plugin marketplace add hellomarvis/lumexa-mcp
 /plugin install lumexa@lumexa
 ```
 
