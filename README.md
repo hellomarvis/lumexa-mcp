@@ -1,6 +1,6 @@
-# Lumexa for Claude
+# Lumexa AI for Claude
 
-[Lumexa](https://lumexaai.com) turns an app idea into a plan (PRD), design options and a live app. This plugin connects Claude to Lumexa, so you can do all of that from a conversation:
+[Lumexa AI](https://lumexaai.com) turns an app idea into a plan (PRD), design options and a live app. This plugin connects Claude to Lumexa, so you can do all of that from a conversation:
 
 - Start a new app from an idea or a document, and answer Lumexa's questions
 - Read and change the plan, pick a design, and start the build

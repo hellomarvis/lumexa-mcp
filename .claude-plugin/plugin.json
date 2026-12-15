@@ -1,5 +1,6 @@
 {
   "name": "lumexa",
+  "displayName": "Lumexa AI",
   "version": "1.0.0",
   "description": "Turn an app idea into a plan, designs and a live app with Lumexa, then change and publish it, from Claude.",
   "author": {
