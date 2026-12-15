@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "lumexa": {
+      "type": "http",
+      "url": "https://mcp.lumexaai.com/mcp"
+    }
+  }
+}

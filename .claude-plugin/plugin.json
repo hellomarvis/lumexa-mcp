@@ -1,0 +1,20 @@
+{
+  "name": "lumexa",
+  "version": "1.0.0",
+  "description": "Turn an app idea into a plan, designs and a live app with Lumexa, then change and publish it, from Claude.",
+  "author": {
+    "name": "Lumexa",
+    "url": "https://lumexaai.com"
+  },
+  "homepage": "https://lumexaai.com/en/docs/mcp",
+  "keywords": [
+    "lumexa",
+    "app builder",
+    "mcp",
+    "prd",
+    "no-code"
+  ],
+  "license": "MIT",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://lumexaai.com/en/privacy"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "lumexa",
+  "description": "The official Lumexa plugin for Claude.",
+  "owner": {
+    "name": "Lumexa",
+    "url": "https://lumexaai.com"
+  },
+  "plugins": [
+    {
+      "name": "lumexa",
+      "source": "./",
+      "description": "Build and manage Lumexa apps from Claude."
+    }
+  ]
+}
